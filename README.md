@@ -8,4 +8,4 @@ Données : `data/live/london.json` et `data/selection/london.json` du dépôt Ra
 
 ## Droits
 
-© 2026 Christophe Bey – MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).
+© 2026 MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).
